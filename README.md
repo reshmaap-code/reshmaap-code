@@ -1,6 +1,6 @@
-# Hi, I'm Reshma A P 👋
+Hi, I'm Reshma A P 👋
 
-### MCA Graduate | Aspiring Software Tester | QA Engineer
+MCA Graduate | Aspiring Software Tester | QA Engineer
 
 MCA graduate with hands-on software testing practice at Luminar Technolab and two years of professional experience at Capgemini.
 
@@ -8,58 +8,82 @@ Interested in Software Testing and Quality Assurance, with knowledge of Manual T
 
 ---
 
-## 🛠️ TECHNICAL SKILLS
+Technical Skills
 
-**Manual Testing**
+MANUAL TESTING
 
-Test Case Preparation and Execution · Bug Reporting and Defect Tracking · Positive and Negative Testing · Black Box Testing · Functional and Regression Testing
+"Manual Testing" (https://img.shields.io/badge/Manual_Testing-555555?style=flat-square)
+"Test Case Preparation" (https://img.shields.io/badge/Test_Case_Preparation-555555?style=flat-square)
+"Bug Reporting" (https://img.shields.io/badge/Bug_Reporting-555555?style=flat-square)
+"Functional Testing" (https://img.shields.io/badge/Functional_Testing-555555?style=flat-square)
+"Regression Testing" (https://img.shields.io/badge/Regression_Testing-555555?style=flat-square)
+"Black Box Testing" (https://img.shields.io/badge/Black_Box_Testing-555555?style=flat-square)
 
-**Automation Testing**
+AUTOMATION TESTING
 
-Selenium WebDriver · Selenium IDE · TestNG · JUnit · Locators and Waits · Data-Driven Testing
+"Selenium WebDriver" (https://img.shields.io/badge/Selenium_WebDriver-555555?style=flat-square)
+"Selenium IDE" (https://img.shields.io/badge/Selenium_IDE-555555?style=flat-square)
+"TestNG" (https://img.shields.io/badge/TestNG-555555?style=flat-square)
+"JUnit" (https://img.shields.io/badge/JUnit-555555?style=flat-square)
+"Locators and Waits" (https://img.shields.io/badge/Locators_&_Waits-555555?style=flat-square)
+"Data Driven Testing" (https://img.shields.io/badge/Data_Driven_Testing-555555?style=flat-square)
 
-**Programming Languages**
+PROGRAMMING LANGUAGES
 
-Java · Python · PHP · JavaScript · C
+"Java" (https://img.shields.io/badge/Java-555555?style=flat-square)
+"Python" (https://img.shields.io/badge/Python-555555?style=flat-square)
+"PHP" (https://img.shields.io/badge/PHP-555555?style=flat-square)
+"JavaScript" (https://img.shields.io/badge/JavaScript-555555?style=flat-square)
+"C" (https://img.shields.io/badge/C-555555?style=flat-square)
 
-**Database**
+DATABASE
 
-SQL · MySQL
+"SQL" (https://img.shields.io/badge/SQL-555555?style=flat-square)
+"MySQL" (https://img.shields.io/badge/MySQL-555555?style=flat-square)
 
-**Tools**
+TOOLS
 
-Git · GitHub · Excel · VS Code
+"Git" (https://img.shields.io/badge/Git-555555?style=flat-square)
+"GitHub" (https://img.shields.io/badge/GitHub-555555?style=flat-square)
+"Excel" (https://img.shields.io/badge/Excel-555555?style=flat-square)
+"VS Code" (https://img.shields.io/badge/VS_Code-555555?style=flat-square)
 
-**AI and Machine Learning**
+AI AND MACHINE LEARNING
 
-NLP · RAG Pipelines · FAISS · Scikit-learn · Pandas · Streamlit · Neo4j
+"NLP" (https://img.shields.io/badge/NLP-555555?style=flat-square)
+"RAG Pipelines" (https://img.shields.io/badge/RAG_Pipelines-555555?style=flat-square)
+"FAISS" (https://img.shields.io/badge/FAISS-555555?style=flat-square)
+"Scikit Learn" (https://img.shields.io/badge/Scikit--learn-555555?style=flat-square)
+"Pandas" (https://img.shields.io/badge/Pandas-555555?style=flat-square)
+"Streamlit" (https://img.shields.io/badge/Streamlit-555555?style=flat-square)
+"Neo4j" (https://img.shields.io/badge/Neo4j-555555?style=flat-square)
 
 ---
 
-## 🚀 ACADEMIC PROJECTS
+Academic Projects
 
-### 01. MindMaze – Phishing Victim Likelihood Prediction
+1. MindMaze – Phishing Victim Likelihood Prediction
 
-**Technologies:** Python · Django · Machine Learning · Pandas · Scikit-learn
+Technologies: Python, Django, Machine Learning, Pandas, Scikit-learn
 
 - Developed a machine learning system to predict phishing susceptibility using behavioural and interaction-related features.
 - Applied a Random Forest model to analyse phishing-related patterns and generate risk predictions.
 - Created a Django dashboard to display prediction results, risk levels and awareness-related insights.
 
-### 02. Smart QR-Based Visitor Approval System with Auto-Rejection
+2. Smart QR-Based Visitor Approval System with Auto-Rejection
 
-**Technologies:** HTML · CSS · JavaScript · PHP · MySQL
+Technologies: HTML, CSS, JavaScript, PHP, MySQL
 
 - Developed a full-stack QR-based visitor management system.
 - Implemented automated approval and rejection workflows.
 - Integrated backend logic and MySQL database workflows for visitor verification and access control.
 - Built responsive interfaces for visitor registration, approval tracking and status updates.
 
-### 03. AI Research Paper Summarizer & Insight Extractor
+3. AI Research Paper Summarizer & Insight Extractor
 
-**Internship:** Infosys Springboard
+Internship: Infosys Springboard
 
-**Technologies:** Python · NLP · RAG · FAISS · Streamlit · Neo4j
+Technologies: Python, NLP, RAG, FAISS, Streamlit, Neo4j
 
 - Built an AI-powered platform to process and summarize research papers.
 - Integrated a RAG pipeline with FAISS semantic search.
@@ -67,7 +91,7 @@ NLP · RAG Pipelines · FAISS · Scikit-learn · Pandas · Streamlit · Neo4j
 
 ---
 
-## 🧪 SOFTWARE TESTING PRACTICE
+Software Testing Practice
 
 - Practising manual testing on web applications.
 - Preparing and executing test cases.
@@ -77,33 +101,32 @@ NLP · RAG Pipelines · FAISS · Scikit-learn · Pandas · Streamlit · Neo4j
 
 ---
 
-## 💼 PROFESSIONAL EXPERIENCE
+Professional Experience
 
-**Software Associate – Capgemini** | 2022–2024
+Software Associate – Capgemini | 2022–2024
 
 - Resolved enterprise access, session and performance issues through debugging and root-cause analysis.
 - Managed incidents and service requests while ensuring SLA compliance.
 
 ---
 
-## 🎓 EDUCATION
+Education
 
-**Master of Computer Applications (MCA)**
-
+Master of Computer Applications (MCA)
 Vidya Academy of Science and Technology | 2024–2026
-
 CGPA: 9.1
 
-**Bachelor of Science (B.Sc.) in Electronics**
-
+Bachelor of Science (B.Sc.) in Electronics
 College of Applied Science, Vattamkulam | 2019–2022
-
 CGPA: 8.05
 
 ---
 
-## 📫 CONNECT WITH ME
+Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/reshma-a-p/
-- GitHub: https://github.com/reshmaap-code
--
+- LinkedIn: "Reshma A P" (https://www.linkedin.com/in/reshma-a-p/)
+- GitHub: "reshmaap-code" (https://github.com/reshmaap-code)
+
+---
+
+Continuously learning and growing in Software Testing, Quality Assurance and Automation.
